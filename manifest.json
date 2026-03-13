@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Limpador Automático",
+  "version": "1.0",
+  "description": "Limpa histórico, cookies e downloads ao iniciar o Chrome.",
+  "permissions": [
+    "browsingData",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
